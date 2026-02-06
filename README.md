@@ -1,1 +1,2 @@
-# Relaci-n-espacial-primer-plano-fondo
+# Relación-espacial-primer-plano-fondo
+En una fotografía de paisaje la presencia de planos cercanos y lejanos da profundidad a la imagen. Con las dimensiones en comparación con el fondo crea un re alejamiento de lo que aparece con dimensiones pequeñas; de ahí el efecto de profundidad. Es lo que sucede en esta imagen, donde las vistosas flores rojas aparecen del mismo tamaño que los grandes rascacielos de Río de Janeiro que están al otro lado de la laguna. Así se tiene una idea clara de la distancia que media entre el Corcovado (desde donde se ha obtenido la fotografía), la ciudad y las islas del fondo. 
